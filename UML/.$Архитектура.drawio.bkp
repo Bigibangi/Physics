@@ -1,0 +1,16 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.5.2 Chrome/142.0.7444.265 Electron/39.6.1 Safari/537.36" version="29.5.2">
+  <diagram name="Страница-1" id="um5p_zWOaA9nHeoyoh9a">
+    <mxGraphModel dx="1380" dy="1186" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="60chSj3mlfkfmzFf2qAZ-3" parent="1" style="text;strokeColor=none;fillColor=none;html=1;whiteSpace=wrap;verticalAlign=middle;overflow=hidden;" value="&lt;ul&gt;&lt;li&gt;Регистрация в системе игровые объекты на сцене&lt;/li&gt;&lt;li&gt;Обработка нужных объектов в каждой отдельной системе&lt;/li&gt;&lt;/ul&gt;" vertex="1">
+          <mxGeometry height="80" width="420" x="30" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="60chSj3mlfkfmzFf2qAZ-4" parent="1" style="text;strokeColor=none;fillColor=none;html=1;fontSize=24;fontStyle=1;verticalAlign=middle;align=center;" value="Проблематика" vertex="1">
+          <mxGeometry height="40" width="100" x="70" y="110" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
